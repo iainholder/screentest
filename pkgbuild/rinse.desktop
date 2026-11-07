@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Rinse
+Comment=Fill the screen with a solid color to find dead pixels and clean it
+Keywords=pixel;dead;stuck;screen;monitor;clean;test;
+Exec=rinse
+Icon=rinse
+Terminal=false
+Categories=Utility;
+StartupWMClass=rinse

@@ -44,14 +44,14 @@ Controller::Controller(QObject *parent) : QObject(parent), m_colors(this) {
     const QIcon icon = makeIcon();
     qApp->setWindowIcon(icon);
     m_tray.setIcon(icon);
-    m_tray.setToolTip(tr("Rinse"));
+    m_tray.setToolTip(tr("Screentest"));
     m_tray.setContextMenu(&m_trayMenu);
     connect(&m_tray, &QSystemTrayIcon::activated, this, [this](QSystemTrayIcon::ActivationReason reason) {
         if (reason == QSystemTrayIcon::Trigger)
             setShowing(!m_showing);
     });
     if (!QSystemTrayIcon::isSystemTrayAvailable())
-        qWarning("rinse: no system tray found; right-click the color for the menu");
+        qWarning("screentest: no system tray found; right-click the color for the menu");
     m_tray.show();
 
     for (QScreen *screen : QGuiApplication::screens())

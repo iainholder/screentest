@@ -15,7 +15,7 @@ Surface::Surface(QScreen *screen) {
     // bar and stays put across workspace switches.
     if (QGuiApplication::platformName().startsWith("wayland")) {
         auto *layer = LayerShellQt::Window::get(this);
-        layer->setScope("rinse");
+        layer->setScope("screentest");
         layer->setLayer(LayerShellQt::Window::LayerOverlay);
         layer->setAnchors(LayerShellQt::Window::Anchors(
             LayerShellQt::Window::AnchorTop | LayerShellQt::Window::AnchorBottom |

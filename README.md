@@ -1,4 +1,4 @@
-# Rinse
+# Screentest
 
 Fills the whole screen with one solid color, to spot dead or stuck pixels and
 to see the smudges while you clean. Lives in the system tray. Launching it

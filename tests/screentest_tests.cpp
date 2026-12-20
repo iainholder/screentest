@@ -5,7 +5,7 @@
 #include "controller.h"
 #include "surface.h"
 
-class RinseTests : public QObject {
+class ScreentestTests : public QObject {
     Q_OBJECT
 
 private slots:
@@ -63,5 +63,5 @@ private slots:
     }
 };
 
-QTEST_MAIN(RinseTests)
-#include "rinse_tests.moc"
+QTEST_MAIN(ScreentestTests)
+#include "screentest_tests.moc"

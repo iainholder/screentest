@@ -14,7 +14,7 @@ class Surface;
 // Owns the current color, one surface per monitor, and the tray icon.
 class Controller : public QObject {
     Q_OBJECT
-    Q_CLASSINFO("D-Bus Interface", "dev.rinse.Rinse")
+    Q_CLASSINFO("D-Bus Interface", "dev.screentest.Screentest")
 
 public:
     explicit Controller(QObject *parent = nullptr);

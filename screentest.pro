@@ -1,7 +1,7 @@
 QT += core gui widgets dbus
 
 CONFIG += c++17 release
-TARGET = rinse
+TARGET = screentest
 TEMPLATE = app
 
 LIBS += -lLayerShellQtInterface

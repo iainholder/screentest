@@ -1,10 +1,10 @@
 [Desktop Entry]
 Type=Application
-Name=Rinse
+Name=Screentest
 Comment=Fill the screen with a solid color to find dead pixels and clean it
 Keywords=pixel;dead;stuck;screen;monitor;clean;test;
-Exec=rinse
-Icon=rinse
+Exec=screentest
+Icon=screentest
 Terminal=false
 Categories=Utility;
-StartupWMClass=rinse
+StartupWMClass=screentest
